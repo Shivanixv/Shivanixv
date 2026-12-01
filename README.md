@@ -10,6 +10,7 @@
 - CSS
 - JavaScript
 - Java
+- Python
 
 ## Projects
 - Student Management System
