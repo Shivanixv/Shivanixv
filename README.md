@@ -1,33 +1,37 @@
-## Hi there 👋
-# Hi, I'm Shivani 👋
+ # Hi, I'm Shivani 👋
 
-💻 C++, HTML, CSS, JavaScript, java  
-🚀 Interested in Software Development  
+🎓 Student | Aspiring AI/ML Developer
 
-## Skills
-- C++
-- HTML
-- CSS
-- JavaScript
-- Java
-- Python
+💻 Interested in Python, Generative AI, Machine Learning and Data Analytics.
 
-## Projects
-- Student Management System
-- Expense Tracker
-- Calculator Web App
-- To-do-list Web App 
-<!--
-**Shivanixv/Shivanixv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 I enjoy building practical applications and exploring how AI can solve real-world problems.
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programming:** Python, C, C++, Java, JavaScript
+- **Web Development:** HTML, CSS
+- **Data & AI:** Pandas, NumPy, Scikit-learn, Machine Learning
+- **Databases:** SQL, SQLite
+- **Tools:** Git, GitHub, VS Code, Streamlit
+
+## 🚀 Featured Projects
+
+- **Askora – RAG PDF Assistant:** AI-powered PDF question-answering application using Google Gemini, ChromaDB and Streamlit.
+- **Pennywise AI – Expense Tracker:** Smart expense tracking and analytics application with machine learning features.
+- **Movie Recommendation System:** Movie recommendations using machine learning, TF-IDF and clustering.
+- **Sales Data Analysis Dashboard:** Interactive sales analytics dashboard using Python and Streamlit.
+- **TaskFlow – To-Do List Web App:** Browser-based task management application using HTML, CSS and JavaScript.
+
+## 📜 Certifications
+
+- AWS Cloud Practitioner
+- IBM SkillsBuild – AI Fundamentals
+
+## 📫 Connect With Me
+
+- GitHub: [@Shivanixv](https://github.com/Shivanixv)
+- LinkedIn: [Shivani Lalage](https://linkedin.com/in/shivani-lalage-215911270)
+
+---
+
+⭐ Always learning, building and exploring new technologies!
